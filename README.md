@@ -68,7 +68,7 @@ DEEPSEEK_API_KEY=your_api_key
 启动服务：
 
 ```bash
-python -m uvicorn main:app --reload --port 8000
+python -m uvicorn main:app --reload --port 8001
 ```
 
 ### 3. 启动前端
